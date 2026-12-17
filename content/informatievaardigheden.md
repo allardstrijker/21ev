@@ -1,13 +1,3 @@
----
-layout: "course"
-title: "Informatievaardigheden"
-nav_label: "Informatievaardigheden"
-permalink: "/informatievaardigheden.html"
-order: 6
-icon: "/assets/navigatie/prompts-basiskennis.webp"
-topics: [{"href": "#informatievaardigheden-in-het-hoger-beroepsonderwijs", "label": "Informatievaardigheden in het hoger beroepsonderwijs", "icon": "/assets/navigatie/prompts-basiskennis.webp", "source": "content/informatievaardigheden.markdown"}, {"href": "#belang-voor-onderwijs-en-beroepspraktijk", "label": "Belang voor onderwijs en beroepspraktijk", "icon": "/assets/navigatie/prompts-onderwijs.webp", "source": "content/informatievaardigheden.markdown"}, {"href": "#relevante-bronnen", "label": "Relevante bronnen", "icon": "/assets/navigatie/prompts-onderzoek.webp", "source": "content/informatievaardigheden.markdown"}]
----
-
 <span id="h.7wn0dbu30xpx"></span>
 
 ## Informatievaardigheden in het hoger beroepsonderwijs {#informatievaardigheden-in-het-hoger-beroepsonderwijs}

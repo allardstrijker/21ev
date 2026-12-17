@@ -1,0 +1,311 @@
+{
+  "repo": "21ev",
+  "pages": [
+    {
+      "id": "startpagina",
+      "title": "Algemene vaardigheden in het hbo",
+      "label": "Startpagina",
+      "icon": "assets/navigatie/site-vaardigheden.webp",
+      "topics": [
+        {
+          "href": "?pagina=communiceren",
+          "label": "Communiceren",
+          "icon": "assets/navigatie/prompts-student.webp"
+        },
+        {
+          "href": "?pagina=creatief-denken-en-handelen",
+          "label": "Creatief denken en handelen",
+          "icon": "assets/navigatie/prompts-voorbeeld.webp"
+        },
+        {
+          "href": "?pagina=computational-thinking",
+          "label": "Computational Thinking",
+          "icon": "assets/navigatie/prompts-prompt.webp"
+        },
+        {
+          "href": "?pagina=ict-basisvaardigheden",
+          "label": "ICT basisvaardigheden",
+          "icon": "assets/navigatie/prompts-prompt.webp"
+        },
+        {
+          "href": "?pagina=informatievaardigheden",
+          "label": "Informatievaardigheden",
+          "icon": "assets/navigatie/prompts-basiskennis.webp"
+        },
+        {
+          "href": "?pagina=mediawijsheid",
+          "label": "Mediawijsheid",
+          "icon": "assets/navigatie/prompts-ethiek.webp"
+        },
+        {
+          "href": "?pagina=kritisch-denken",
+          "label": "Kritisch denken",
+          "icon": "assets/navigatie/prompts-basiskennis.webp"
+        },
+        {
+          "href": "?pagina=probleemoplossen",
+          "label": "Probleemoplossen",
+          "icon": "assets/navigatie/prompts-onderwijs.webp"
+        },
+        {
+          "href": "?pagina=samenwerken",
+          "label": "Samenwerken",
+          "icon": "assets/navigatie/prompts-student.webp"
+        },
+        {
+          "href": "?pagina=sociale-en-culturele-vaardigheden",
+          "label": "Sociale en culturele vaardigheden",
+          "icon": "assets/navigatie/prompts-student.webp"
+        },
+        {
+          "href": "?pagina=zelfregulering",
+          "label": "Zelfregulering",
+          "icon": "assets/navigatie/prompts-student.webp"
+        }
+      ]
+    },
+    {
+      "id": "communiceren",
+      "title": "Communiceren",
+      "label": "Communiceren",
+      "icon": "assets/navigatie/prompts-student.webp",
+      "topics": [
+        {
+          "href": "#communiceren-in-het-hoger-beroepsonderwijs",
+          "label": "Communiceren in het hoger beroepsonderwijs",
+          "icon": "assets/navigatie/prompts-student.webp"
+        },
+        {
+          "href": "#belang-voor-onderwijs-en-beroepspraktijk",
+          "label": "Belang voor onderwijs en beroepspraktijk",
+          "icon": "assets/navigatie/prompts-onderwijs.webp"
+        },
+        {
+          "href": "#relevante-bronnen",
+          "label": "Relevante bronnen",
+          "icon": "assets/navigatie/prompts-onderzoek.webp"
+        }
+      ]
+    },
+    {
+      "id": "creatief-denken-en-handelen",
+      "title": "Creatief denken en handelen",
+      "label": "Creatief denken en handelen",
+      "icon": "assets/navigatie/prompts-voorbeeld.webp",
+      "topics": [
+        {
+          "href": "#creatief-denken-binnen-de-beroepspraktijk",
+          "label": "Creatief denken binnen de beroepspraktijk",
+          "icon": "assets/navigatie/prompts-voorbeeld.webp"
+        }
+      ]
+    },
+    {
+      "id": "computational-thinking",
+      "title": "Computational Thinking",
+      "label": "Computational Thinking",
+      "icon": "assets/navigatie/prompts-prompt.webp",
+      "topics": [
+        {
+          "href": "#computational-thinking-in-het-hoger-beroepsonderwijs",
+          "label": "Computational Thinking in het hoger beroepsonderwijs",
+          "icon": "assets/navigatie/prompts-prompt.webp"
+        },
+        {
+          "href": "#belang-voor-onderwijs-en-beroepspraktijk",
+          "label": "Belang voor onderwijs en beroepspraktijk",
+          "icon": "assets/navigatie/prompts-onderwijs.webp"
+        },
+        {
+          "href": "#relevante-bronnen",
+          "label": "Relevante bronnen",
+          "icon": "assets/navigatie/prompts-onderzoek.webp"
+        }
+      ]
+    },
+    {
+      "id": "ict-basisvaardigheden",
+      "title": "ICT basisvaardigheden",
+      "label": "ICT basisvaardigheden",
+      "icon": "assets/navigatie/prompts-prompt.webp",
+      "topics": [
+        {
+          "href": "#basisvaardigheden-ict-in-het-hoger-beroepsonderwijs",
+          "label": "Basisvaardigheden ICT in het hoger beroepsonderwijs",
+          "icon": "assets/navigatie/prompts-prompt.webp"
+        },
+        {
+          "href": "#belang-voor-onderwijs-en-beroepspraktijk",
+          "label": "Belang voor onderwijs en beroepspraktijk",
+          "icon": "assets/navigatie/prompts-onderwijs.webp"
+        },
+        {
+          "href": "#relevante-online-bronnen",
+          "label": "Relevante online bronnen",
+          "icon": "assets/navigatie/prompts-onderzoek.webp"
+        }
+      ]
+    },
+    {
+      "id": "informatievaardigheden",
+      "title": "Informatievaardigheden",
+      "label": "Informatievaardigheden",
+      "icon": "assets/navigatie/prompts-basiskennis.webp",
+      "topics": [
+        {
+          "href": "#informatievaardigheden-in-het-hoger-beroepsonderwijs",
+          "label": "Informatievaardigheden in het hoger beroepsonderwijs",
+          "icon": "assets/navigatie/prompts-basiskennis.webp"
+        },
+        {
+          "href": "#belang-voor-onderwijs-en-beroepspraktijk",
+          "label": "Belang voor onderwijs en beroepspraktijk",
+          "icon": "assets/navigatie/prompts-onderwijs.webp"
+        },
+        {
+          "href": "#relevante-bronnen",
+          "label": "Relevante bronnen",
+          "icon": "assets/navigatie/prompts-onderzoek.webp"
+        }
+      ]
+    },
+    {
+      "id": "mediawijsheid",
+      "title": "Mediawijsheid",
+      "label": "Mediawijsheid",
+      "icon": "assets/navigatie/prompts-ethiek.webp",
+      "topics": [
+        {
+          "href": "#mediawijsheid-in-het-hoger-beroepsonderwijs",
+          "label": "Mediawijsheid in het hoger beroepsonderwijs",
+          "icon": "assets/navigatie/prompts-ethiek.webp"
+        },
+        {
+          "href": "#belang-voor-onderwijs-en-beroepspraktijk",
+          "label": "Belang voor onderwijs en beroepspraktijk",
+          "icon": "assets/navigatie/prompts-onderwijs.webp"
+        },
+        {
+          "href": "#relevante-online-bronnen",
+          "label": "Relevante online bronnen",
+          "icon": "assets/navigatie/prompts-onderzoek.webp"
+        }
+      ]
+    },
+    {
+      "id": "kritisch-denken",
+      "title": "Kritisch denken",
+      "label": "Kritisch denken",
+      "icon": "assets/navigatie/prompts-basiskennis.webp",
+      "topics": [
+        {
+          "href": "#kritisch-denken-in-het-hoger-beroepsonderwijs",
+          "label": "Kritisch denken in het hoger beroepsonderwijs",
+          "icon": "assets/navigatie/prompts-basiskennis.webp"
+        },
+        {
+          "href": "#belang-in-onderwijs-en-beroepspraktijk",
+          "label": "Belang in onderwijs en beroepspraktijk",
+          "icon": "assets/navigatie/prompts-onderwijs.webp"
+        },
+        {
+          "href": "#relevante-bronnen",
+          "label": "Relevante bronnen",
+          "icon": "assets/navigatie/prompts-onderzoek.webp"
+        }
+      ]
+    },
+    {
+      "id": "probleemoplossen",
+      "title": "Probleemoplossen",
+      "label": "Probleemoplossen",
+      "icon": "assets/navigatie/prompts-onderwijs.webp",
+      "topics": [
+        {
+          "href": "#probleemoplossen-in-het-hoger-beroepsonderwijs",
+          "label": "Probleemoplossen in het hoger beroepsonderwijs",
+          "icon": "assets/navigatie/prompts-onderwijs.webp"
+        },
+        {
+          "href": "#belang-voor-onderwijs-en-beroepspraktijk",
+          "label": "Belang voor onderwijs en beroepspraktijk",
+          "icon": "assets/navigatie/prompts-onderwijs.webp"
+        },
+        {
+          "href": "#relevante-bronnen",
+          "label": "Relevante bronnen",
+          "icon": "assets/navigatie/prompts-onderzoek.webp"
+        }
+      ]
+    },
+    {
+      "id": "samenwerken",
+      "title": "Samenwerken",
+      "label": "Samenwerken",
+      "icon": "assets/navigatie/prompts-student.webp",
+      "topics": [
+        {
+          "href": "#samenwerken-in-het-hoger-beroepsonderwijs",
+          "label": "Samenwerken in het hoger beroepsonderwijs",
+          "icon": "assets/navigatie/prompts-student.webp"
+        },
+        {
+          "href": "#belang-in-onderwijs-en-beroepspraktijk",
+          "label": "Belang in onderwijs en beroepspraktijk",
+          "icon": "assets/navigatie/prompts-onderwijs.webp"
+        },
+        {
+          "href": "#relevante-online-bronnen",
+          "label": "Relevante online bronnen",
+          "icon": "assets/navigatie/prompts-onderzoek.webp"
+        }
+      ]
+    },
+    {
+      "id": "sociale-en-culturele-vaardigheden",
+      "title": "Sociale en culturele vaardigheden",
+      "label": "Sociale en culturele vaardigheden",
+      "icon": "assets/navigatie/prompts-student.webp",
+      "topics": [
+        {
+          "href": "#sociale-en-culturele-vaardigheden-in-het-hoger-beroepsonderwijs",
+          "label": "Sociale en culturele vaardigheden in het hoger beroepsonderwijs",
+          "icon": "assets/navigatie/prompts-student.webp"
+        },
+        {
+          "href": "#belang-in-onderwijs-en-beroepspraktijk",
+          "label": "Belang in onderwijs en beroepspraktijk",
+          "icon": "assets/navigatie/prompts-onderwijs.webp"
+        },
+        {
+          "href": "#relevante-online-bronnen",
+          "label": "Relevante online bronnen",
+          "icon": "assets/navigatie/prompts-onderzoek.webp"
+        }
+      ]
+    },
+    {
+      "id": "zelfregulering",
+      "title": "Zelfregulering",
+      "label": "Zelfregulering",
+      "icon": "assets/navigatie/prompts-student.webp",
+      "topics": [
+        {
+          "href": "#zelfregulering-in-het-hoger-beroepsonderwijs",
+          "label": "Zelfregulering in het hoger beroepsonderwijs",
+          "icon": "assets/navigatie/prompts-student.webp"
+        },
+        {
+          "href": "#belang-in-onderwijs-en-beroepspraktijk",
+          "label": "Belang in onderwijs en beroepspraktijk",
+          "icon": "assets/navigatie/prompts-onderwijs.webp"
+        },
+        {
+          "href": "#relevante-bronnen",
+          "label": "Relevante bronnen",
+          "icon": "assets/navigatie/prompts-onderzoek.webp"
+        }
+      ]
+    }
+  ]
+}

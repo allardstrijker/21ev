@@ -1,0 +1,11 @@
+---
+layout: null
+permalink: /404.html
+---
+<script>
+const root="/21ev/";
+const paths={"index.html": "startpagina", "communiceren.html": "communiceren", "creatief-denken-en-handelen.html": "creatief-denken-en-handelen", "computational-thinking.html": "computational-thinking", "ict-basisvaardigheden.html": "ict-basisvaardigheden", "informatievaardigheden.html": "informatievaardigheden", "mediawijsheid.html": "mediawijsheid", "kritisch-denken.html": "kritisch-denken", "probleemoplossen.html": "probleemoplossen", "samenwerken.html": "samenwerken", "sociale-en-culturele-vaardigheden.html": "sociale-en-culturele-vaardigheden", "zelfregulering.html": "zelfregulering", "homepage.html": "startpagina"};
+const path=decodeURIComponent(location.pathname.slice(root.length)).replace(/\/$/,'');
+if(Object.hasOwn(paths,path))location.replace(root+'?pagina='+encodeURIComponent(paths[path])+location.hash);
+</script>
+<p>Pagina niet gevonden. <a href="/21ev/">Naar de startpagina</a></p>

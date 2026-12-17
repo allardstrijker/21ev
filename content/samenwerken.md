@@ -1,13 +1,3 @@
----
-layout: "course"
-title: "Samenwerken"
-nav_label: "Samenwerken"
-permalink: "/samenwerken.html"
-order: 10
-icon: "/assets/navigatie/prompts-student.webp"
-topics: [{"href": "#samenwerken-in-het-hoger-beroepsonderwijs", "label": "Samenwerken in het hoger beroepsonderwijs", "icon": "/assets/navigatie/prompts-student.webp", "source": "content/samenwerken.markdown"}, {"href": "#belang-in-onderwijs-en-beroepspraktijk", "label": "Belang in onderwijs en beroepspraktijk", "icon": "/assets/navigatie/prompts-onderwijs.webp", "source": "content/samenwerken.markdown"}, {"href": "#relevante-online-bronnen", "label": "Relevante online bronnen", "icon": "/assets/navigatie/prompts-onderzoek.webp", "source": "content/samenwerken.markdown"}]
----
-
 <span id="h.xx6xgq5s880o"></span>
 
 ## Samenwerken in het hoger beroepsonderwijs {#samenwerken-in-het-hoger-beroepsonderwijs}
@@ -38,13 +28,13 @@ Deze vaardigheden maken het mogelijk om effectief bij te dragen aan gemeenschapp
 
 Samenwerken is in elke hbo-opleiding en in vrijwel elk beroep essentieel. Je bent meestal onderdeel van een team, projectgroep of netwerk. Effectieve samenwerking betekent dat je kunt meebewegen, afstemmen en bijdragen aan gezamenlijke doelen – ook met mensen die anders zijn dan jij.
 
-**Techniek****<br>** Technici werken vaak in multidisciplinaire teams (bijvoorbeeld engineers, ontwerpers, technici). Elk teamlid moet zijn rol kennen en bijdragen. Goede communicatie, afstemming en respect voor elkaars expertise zijn cruciaal voor een werkend eindproduct.
+**Techniek**<br> Technici werken vaak in multidisciplinaire teams (bijvoorbeeld engineers, ontwerpers, technici). Elk teamlid moet zijn rol kennen en bijdragen. Goede communicatie, afstemming en respect voor elkaars expertise zijn cruciaal voor een werkend eindproduct.
 
-**Zorg****<br>** In de zorg werken verpleegkundigen, artsen, therapeuten, begeleiders en anderen nauw samen rond cliënten. Heldere communicatie, afspraken nakomen en respect voor professionele diversiteit zorgen voor betere zorg. Interprofessioneel samenwerken is hierin de standaard inzet ([kpz.nl](<https://www.kpz.nl/publicaties/interprofessioneel-samenwerken-samen-sta-je-sterker/>),[zuyd.nl](<https://www.zuyd.nl/opleidingen/social-work>),[demedischspecialist.nl](<https://demedischspecialist.nl/sites/default/files/2022-11/FMS_Werkvormen_IPL.pdf>)).
+**Zorg**<br> In de zorg werken verpleegkundigen, artsen, therapeuten, begeleiders en anderen nauw samen rond cliënten. Heldere communicatie, afspraken nakomen en respect voor professionele diversiteit zorgen voor betere zorg. Interprofessioneel samenwerken is hierin de standaard inzet ([kpz.nl](<https://www.kpz.nl/publicaties/interprofessioneel-samenwerken-samen-sta-je-sterker/>),[zuyd.nl](<https://www.zuyd.nl/opleidingen/social-work>),[demedischspecialist.nl](<https://demedischspecialist.nl/sites/default/files/2022-11/FMS_Werkvormen_IPL.pdf>)).
 
-**Sociaal domein****<br>** Sociaal werkers werken met cliënten, collega’s, vrijwilligers en ketenpartners. Succesvolle samenwerking vraagt om empathie, flexibiliteit, respect voor diversiteit en duidelijke afspraken.
+**Sociaal domein**<br> Sociaal werkers werken met cliënten, collega’s, vrijwilligers en ketenpartners. Succesvolle samenwerking vraagt om empathie, flexibiliteit, respect voor diversiteit en duidelijke afspraken.
 
-**Economie****<br>** In sales-, marketing- en adviesteams is samenwerking essentieel voor klanttevredenheid, innovatie en resultaat. Ideeën delen, strategieën afstemmen en doelen realiseren vragen om effectieve teaminteractie.
+**Economie**<br> In sales-, marketing- en adviesteams is samenwerking essentieel voor klanttevredenheid, innovatie en resultaat. Ideeën delen, strategieën afstemmen en doelen realiseren vragen om effectieve teaminteractie.
 
 In alle domeinen versterkt samenwerken de eigen effectiviteit, het teamresultaat en de kwaliteit van dienstverlening.
 
@@ -52,11 +42,11 @@ In alle domeinen versterkt samenwerken de eigen effectiviteit, het teamresultaat
 
 ### Relevante online bronnen {#relevante-online-bronnen}
 
-1. **Transprofessioneel samenwerken – Hogeschool Rotterdam****<br>** Studenten leren samenwerken binnen interdisciplinaire teams (zoals logopedie, fysiotherapie, social work) om vraagstukken vanuit meerdere perspectieven op te lossen ([hogeschoolrotterdam.nl](<https://www.hogeschoolrotterdam.nl/go/transprofessioneel-samenwerken/>)).
-2. **Facilitator Interprofessioneel Samenwerken – Zuyd Professional****<br>** Post-hbo opleiding waarin je leert teams met uiteenlopende expertises te coachen en samenwerking methodisch te verbeteren ([zuydprofessional.nl](<https://www.zuydprofessional.nl/opleidingen/facilitator-interprofessionele-samenwerking/>))
+1. **Transprofessioneel samenwerken – Hogeschool Rotterdam**<br> Studenten leren samenwerken binnen interdisciplinaire teams (zoals logopedie, fysiotherapie, social work) om vraagstukken vanuit meerdere perspectieven op te lossen ([hogeschoolrotterdam.nl](<https://www.hogeschoolrotterdam.nl/go/transprofessioneel-samenwerken/>)).
+2. **Facilitator Interprofessioneel Samenwerken – Zuyd Professional**<br> Post-hbo opleiding waarin je leert teams met uiteenlopende expertises te coachen en samenwerking methodisch te verbeteren ([zuydprofessional.nl](<https://www.zuydprofessional.nl/opleidingen/facilitator-interprofessionele-samenwerking/>))
 3. **Interprofessioneel samenwerken: samen sta je sterker – KPZ**, gericht op samenwerking in kinderopvang, onderwijs en jeugdzorg ([kpz.nl](<https://www.kpz.nl/publicaties/interprofessioneel-samenwerken-samen-sta-je-sterker/>)).
-4. **Meetinstrumenten voor interprofessioneel samenwerken – HAN****<br>** Toolbox met methoden om samenwerking in team- of netwerkcontext evaluateerbaar te maken ([han.nl](<https://www.han.nl/nieuws/2020/12/meetinstrumenten-voor-interprofessioneel-samenwerken/>)).
-5. **Innovatiecluster Kind &amp; Educatie****<br>** Project van mbo-hbo samenwerking gericht op interprofessionele samenwerking in praktijkcontext ([kindeneducatie.nl](<https://www.kindeneducatie.nl/>)).
+4. **Meetinstrumenten voor interprofessioneel samenwerken – HAN**<br> Toolbox met methoden om samenwerking in team- of netwerkcontext evaluateerbaar te maken ([han.nl](<https://www.han.nl/nieuws/2020/12/meetinstrumenten-voor-interprofessioneel-samenwerken/>)).
+5. **Innovatiecluster Kind &amp; Educatie**<br> Project van mbo-hbo samenwerking gericht op interprofessionele samenwerking in praktijkcontext ([kindeneducatie.nl](<https://www.kindeneducatie.nl/>)).
 
 **Waarom deze bronnen?**
 
