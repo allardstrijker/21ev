@@ -1,0 +1,9 @@
+title: "Algemene vaardigheden"
+subtitle: "Hoger beroepsonderwijs"
+repository: allardstrijker/21ev
+markdown: kramdown
+kramdown:
+  input: GFM
+  auto_ids: false
+  smart_quotes: ["apos", "apos", "quot", "quot"]
+exclude: [README.md]
